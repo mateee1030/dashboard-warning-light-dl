@@ -1,5 +1,4 @@
-# Műszerfalon felvillanó jelzések azonosítása (Deep Learning Projekt)
-
+# Műszerfalon felvillanó jelzések azonosítása
 Komplett, reprodukálható mélytanulási projekt gépjárművek műszerfalán megjelenő szabványos (**ISO 2575**) visszajelző jelzések automatikus felismerésére, súlyossági besorolására és magyar nyelvű sofőrtanácsadásra – **AMD Radeon (DirectML) / NVIDIA CUDA / CPU** támogatással és PyCharmból egy kattintással indítható **6 füles asztali GUI-val**.
 
 ![Modellek összehasonlítása a független teszthalmazon](reports/figures/08_model_comparison_test.png)
