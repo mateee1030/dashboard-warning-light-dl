@@ -1,0 +1,46 @@
+{
+  "cleaning_stats": {
+    "raw_total": 5100,
+    "removed_invalid_label": 0,
+    "removed_corrupted": 10,
+    "removed_tiny_resolution": 8,
+    "removed_exact_duplicate": 96,
+    "removed_near_duplicate": 111,
+    "removed_outlier_dark_or_bright": 84,
+    "kept_clean": 4791,
+    "total_removed": 309
+  },
+  "class_counts_clean": {
+    "check_engine": 345,
+    "oil_pressure": 336,
+    "battery_charge": 342,
+    "brake_system": 340,
+    "abs_warning": 346,
+    "airbag_srs": 344,
+    "coolant_temp": 333,
+    "tpms_tire": 346,
+    "esp_traction": 346,
+    "seatbelt": 344,
+    "high_beam": 341,
+    "fog_light": 342,
+    "low_fuel": 346,
+    "door_open": 340
+  },
+  "source_counts": {
+    "synthetic_iso2575": 4789,
+    "external": 2
+  },
+  "brightness_group_counts": {
+    "bright_glare": 2159,
+    "dark": 1358,
+    "normal": 1272,
+    "external": 2
+  },
+  "blur_group_counts": {
+    "sharp": 2631,
+    "high_blur": 1260,
+    "mild_blur": 898,
+    "unknown": 2
+  },
+  "num_unique_sessions": 36
+}

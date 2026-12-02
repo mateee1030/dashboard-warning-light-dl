@@ -1,0 +1,641 @@
+{
+  "selected_best_model_by_validation": "resnet18_finetuned",
+  "models": [
+    {
+      "run_name": "baseline_hog_logreg",
+      "display_name": "Baseline (HOG+HSV+LogReg)",
+      "test_accuracy": 0.5127,
+      "test_precision_macro": 0.5137,
+      "test_recall_macro": 0.5128,
+      "test_f1_macro": 0.5119,
+      "test_f1_weighted": 0.5118,
+      "test_roc_auc_ovr_macro": 0.8996,
+      "inference_ms_per_image": 1.28,
+      "model_size_mb": 0.05,
+      "total_params": 8540,
+      "per_class_report": {
+        "check_engine": {
+          "precision": 0.4262,
+          "recall": 0.321,
+          "f1": 0.3662,
+          "support": 81
+        },
+        "oil_pressure": {
+          "precision": 0.4598,
+          "recall": 0.5063,
+          "f1": 0.4819,
+          "support": 79
+        },
+        "battery_charge": {
+          "precision": 0.5974,
+          "recall": 0.5897,
+          "f1": 0.5935,
+          "support": 78
+        },
+        "brake_system": {
+          "precision": 0.4944,
+          "recall": 0.5641,
+          "f1": 0.5269,
+          "support": 78
+        },
+        "abs_warning": {
+          "precision": 0.4625,
+          "recall": 0.4625,
+          "f1": 0.4625,
+          "support": 80
+        },
+        "airbag_srs": {
+          "precision": 0.4177,
+          "recall": 0.4125,
+          "f1": 0.4151,
+          "support": 80
+        },
+        "coolant_temp": {
+          "precision": 0.6377,
+          "recall": 0.557,
+          "f1": 0.5946,
+          "support": 79
+        },
+        "tpms_tire": {
+          "precision": 0.6582,
+          "recall": 0.6667,
+          "f1": 0.6624,
+          "support": 78
+        },
+        "esp_traction": {
+          "precision": 0.6628,
+          "recall": 0.7125,
+          "f1": 0.6867,
+          "support": 80
+        },
+        "seatbelt": {
+          "precision": 0.382,
+          "recall": 0.4304,
+          "f1": 0.4048,
+          "support": 79
+        },
+        "high_beam": {
+          "precision": 0.4416,
+          "recall": 0.4304,
+          "f1": 0.4359,
+          "support": 79
+        },
+        "fog_light": {
+          "precision": 0.2927,
+          "recall": 0.3117,
+          "f1": 0.3019,
+          "support": 77
+        },
+        "low_fuel": {
+          "precision": 0.6988,
+          "recall": 0.7342,
+          "f1": 0.716,
+          "support": 79
+        },
+        "door_open": {
+          "precision": 0.5606,
+          "recall": 0.4805,
+          "f1": 0.5175,
+          "support": 77
+        }
+      }
+    },
+    {
+      "run_name": "custom_cnn",
+      "display_name": "Saját CNN (DashboardCNN)",
+      "test_accuracy": 0.4158,
+      "test_precision_macro": 0.4232,
+      "test_recall_macro": 0.4157,
+      "test_f1_macro": 0.3986,
+      "test_f1_weighted": 0.3984,
+      "test_roc_auc_ovr_macro": 0.8793,
+      "inference_ms_per_image": 0.33,
+      "model_size_mb": 1.31,
+      "total_params": 341550,
+      "per_class_report": {
+        "check_engine": {
+          "precision": 0.3614,
+          "recall": 0.7407,
+          "f1": 0.4858,
+          "support": 81
+        },
+        "oil_pressure": {
+          "precision": 0.5172,
+          "recall": 0.3797,
+          "f1": 0.438,
+          "support": 79
+        },
+        "battery_charge": {
+          "precision": 0.2165,
+          "recall": 0.2692,
+          "f1": 0.24,
+          "support": 78
+        },
+        "brake_system": {
+          "precision": 0.4773,
+          "recall": 0.5385,
+          "f1": 0.506,
+          "support": 78
+        },
+        "abs_warning": {
+          "precision": 0.4173,
+          "recall": 0.6625,
+          "f1": 0.5121,
+          "support": 80
+        },
+        "airbag_srs": {
+          "precision": 0.2,
+          "recall": 0.0625,
+          "f1": 0.0952,
+          "support": 80
+        },
+        "coolant_temp": {
+          "precision": 0.2857,
+          "recall": 0.0759,
+          "f1": 0.12,
+          "support": 79
+        },
+        "tpms_tire": {
+          "precision": 0.5213,
+          "recall": 0.6282,
+          "f1": 0.5698,
+          "support": 78
+        },
+        "esp_traction": {
+          "precision": 0.6863,
+          "recall": 0.4375,
+          "f1": 0.5344,
+          "support": 80
+        },
+        "seatbelt": {
+          "precision": 0.25,
+          "recall": 0.2152,
+          "f1": 0.2313,
+          "support": 79
+        },
+        "high_beam": {
+          "precision": 0.806,
+          "recall": 0.6835,
+          "f1": 0.7397,
+          "support": 79
+        },
+        "fog_light": {
+          "precision": 0.6842,
+          "recall": 0.5065,
+          "f1": 0.5821,
+          "support": 77
+        },
+        "low_fuel": {
+          "precision": 0.2308,
+          "recall": 0.1519,
+          "f1": 0.1832,
+          "support": 79
+        },
+        "door_open": {
+          "precision": 0.2707,
+          "recall": 0.4675,
+          "f1": 0.3429,
+          "support": 77
+        }
+      }
+    },
+    {
+      "run_name": "resnet18_frozen",
+      "display_name": "ResNet18 (Feature Extraction)",
+      "test_accuracy": 0.8795,
+      "test_precision_macro": 0.8838,
+      "test_recall_macro": 0.8799,
+      "test_f1_macro": 0.8781,
+      "test_f1_weighted": 0.8779,
+      "test_roc_auc_ovr_macro": 0.9928,
+      "inference_ms_per_image": 0.47,
+      "model_size_mb": 42.74,
+      "total_params": 11183694,
+      "per_class_report": {
+        "check_engine": {
+          "precision": 0.9821,
+          "recall": 0.679,
+          "f1": 0.8029,
+          "support": 81
+        },
+        "oil_pressure": {
+          "precision": 0.8769,
+          "recall": 0.7215,
+          "f1": 0.7917,
+          "support": 79
+        },
+        "battery_charge": {
+          "precision": 0.9136,
+          "recall": 0.9487,
+          "f1": 0.9308,
+          "support": 78
+        },
+        "brake_system": {
+          "precision": 0.8904,
+          "recall": 0.8333,
+          "f1": 0.8609,
+          "support": 78
+        },
+        "abs_warning": {
+          "precision": 0.8916,
+          "recall": 0.925,
+          "f1": 0.908,
+          "support": 80
+        },
+        "airbag_srs": {
+          "precision": 0.7979,
+          "recall": 0.9375,
+          "f1": 0.8621,
+          "support": 80
+        },
+        "coolant_temp": {
+          "precision": 0.8,
+          "recall": 0.8101,
+          "f1": 0.805,
+          "support": 79
+        },
+        "tpms_tire": {
+          "precision": 0.8427,
+          "recall": 0.9615,
+          "f1": 0.8982,
+          "support": 78
+        },
+        "esp_traction": {
+          "precision": 0.925,
+          "recall": 0.925,
+          "f1": 0.925,
+          "support": 80
+        },
+        "seatbelt": {
+          "precision": 0.8434,
+          "recall": 0.8861,
+          "f1": 0.8642,
+          "support": 79
+        },
+        "high_beam": {
+          "precision": 0.9487,
+          "recall": 0.9367,
+          "f1": 0.9427,
+          "support": 79
+        },
+        "fog_light": {
+          "precision": 0.9028,
+          "recall": 0.8442,
+          "f1": 0.8725,
+          "support": 77
+        },
+        "low_fuel": {
+          "precision": 0.8462,
+          "recall": 0.9747,
+          "f1": 0.9059,
+          "support": 79
+        },
+        "door_open": {
+          "precision": 0.9114,
+          "recall": 0.9351,
+          "f1": 0.9231,
+          "support": 77
+        }
+      }
+    },
+    {
+      "run_name": "resnet18_finetuned",
+      "display_name": "ResNet18 (Fine-Tuned)",
+      "test_accuracy": 1.0,
+      "test_precision_macro": 1.0,
+      "test_recall_macro": 1.0,
+      "test_f1_macro": 1.0,
+      "test_f1_weighted": 1.0,
+      "test_roc_auc_ovr_macro": 1.0,
+      "inference_ms_per_image": 0.46,
+      "model_size_mb": 42.74,
+      "total_params": 11183694,
+      "per_class_report": {
+        "check_engine": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 81
+        },
+        "oil_pressure": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 79
+        },
+        "battery_charge": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 78
+        },
+        "brake_system": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 78
+        },
+        "abs_warning": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 80
+        },
+        "airbag_srs": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 80
+        },
+        "coolant_temp": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 79
+        },
+        "tpms_tire": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 78
+        },
+        "esp_traction": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 80
+        },
+        "seatbelt": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 79
+        },
+        "high_beam": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 79
+        },
+        "fog_light": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 77
+        },
+        "low_fuel": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 79
+        },
+        "door_open": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 77
+        }
+      }
+    },
+    {
+      "run_name": "mobilenet_v3_small",
+      "display_name": "MobileNetV3-Small (Fine-Tuned)",
+      "test_accuracy": 0.9991,
+      "test_precision_macro": 0.9991,
+      "test_recall_macro": 0.9991,
+      "test_f1_macro": 0.9991,
+      "test_f1_weighted": 0.9991,
+      "test_roc_auc_ovr_macro": 1.0,
+      "inference_ms_per_image": 2.86,
+      "model_size_mb": 5.96,
+      "total_params": 1532206,
+      "per_class_report": {
+        "check_engine": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 81
+        },
+        "oil_pressure": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 79
+        },
+        "battery_charge": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 78
+        },
+        "brake_system": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 78
+        },
+        "abs_warning": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 80
+        },
+        "airbag_srs": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 80
+        },
+        "coolant_temp": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 79
+        },
+        "tpms_tire": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 78
+        },
+        "esp_traction": {
+          "precision": 1.0,
+          "recall": 0.9875,
+          "f1": 0.9937,
+          "support": 80
+        },
+        "seatbelt": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 79
+        },
+        "high_beam": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 79
+        },
+        "fog_light": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 77
+        },
+        "low_fuel": {
+          "precision": 0.9875,
+          "recall": 1.0,
+          "f1": 0.9937,
+          "support": 79
+        },
+        "door_open": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 77
+        }
+      }
+    }
+  ],
+  "error_analysis": {
+    "best_model": "resnet18_finetuned",
+    "total_test_samples": 1104,
+    "total_errors": 0,
+    "error_rate": 0.0,
+    "top_confused_pairs": [],
+    "subgroup_performance": {
+      "brightness_group": {
+        "bright_glare": {
+          "count": 522,
+          "accuracy": 1.0,
+          "error_count": 0
+        },
+        "dark": {
+          "count": 274,
+          "accuracy": 1.0,
+          "error_count": 0
+        },
+        "normal": {
+          "count": 308,
+          "accuracy": 1.0,
+          "error_count": 0
+        }
+      },
+      "blur_group": {
+        "high_blur": {
+          "count": 308,
+          "accuracy": 1.0,
+          "error_count": 0
+        },
+        "mild_blur": {
+          "count": 203,
+          "accuracy": 1.0,
+          "error_count": 0
+        },
+        "sharp": {
+          "count": 593,
+          "accuracy": 1.0,
+          "error_count": 0
+        }
+      },
+      "occluded": {
+        "False": {
+          "count": 975,
+          "accuracy": 1.0,
+          "error_count": 0
+        },
+        "True": {
+          "count": 129,
+          "accuracy": 1.0,
+          "error_count": 0
+        }
+      },
+      "cluster_type": {
+        "brushed_metal": {
+          "count": 137,
+          "accuracy": 1.0,
+          "error_count": 0
+        },
+        "colored_badge": {
+          "count": 138,
+          "accuracy": 1.0,
+          "error_count": 0
+        },
+        "digital_lcd": {
+          "count": 141,
+          "accuracy": 1.0,
+          "error_count": 0
+        },
+        "light_lcd": {
+          "count": 139,
+          "accuracy": 1.0,
+          "error_count": 0
+        },
+        "matte_plastic": {
+          "count": 141,
+          "accuracy": 1.0,
+          "error_count": 0
+        },
+        "piano_black": {
+          "count": 139,
+          "accuracy": 1.0,
+          "error_count": 0
+        },
+        "sunlit_cluster": {
+          "count": 137,
+          "accuracy": 1.0,
+          "error_count": 0
+        },
+        "white_manual": {
+          "count": 132,
+          "accuracy": 1.0,
+          "error_count": 0
+        }
+      },
+      "style_id": {
+        "0": {
+          "count": 141,
+          "accuracy": 1.0,
+          "error_count": 0
+        },
+        "1": {
+          "count": 139,
+          "accuracy": 1.0,
+          "error_count": 0
+        },
+        "2": {
+          "count": 141,
+          "accuracy": 1.0,
+          "error_count": 0
+        },
+        "3": {
+          "count": 137,
+          "accuracy": 1.0,
+          "error_count": 0
+        },
+        "4": {
+          "count": 137,
+          "accuracy": 1.0,
+          "error_count": 0
+        },
+        "5": {
+          "count": 132,
+          "accuracy": 1.0,
+          "error_count": 0
+        },
+        "6": {
+          "count": 139,
+          "accuracy": 1.0,
+          "error_count": 0
+        },
+        "7": {
+          "count": 138,
+          "accuracy": 1.0,
+          "error_count": 0
+        }
+      }
+    },
+    "mean_confidence_correct": 0.9586,
+    "mean_confidence_errors": null
+  }
+}

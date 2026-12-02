@@ -1,0 +1,69 @@
+{
+  "strategy": "Group-aware stratified split by vehicle_session_id (style-balanced)",
+  "total_clean_samples": 4791,
+  "splits": {
+    "train": {
+      "count": 2596,
+      "ratio": 0.5418,
+      "sessions": [
+        "car_session_00",
+        "car_session_02",
+        "car_session_03",
+        "car_session_08",
+        "car_session_09",
+        "car_session_10",
+        "car_session_11",
+        "car_session_13",
+        "car_session_15",
+        "car_session_17",
+        "car_session_20",
+        "car_session_22",
+        "car_session_23",
+        "car_session_24",
+        "car_session_26",
+        "car_session_28",
+        "car_session_29",
+        "car_session_30",
+        "car_session_33"
+      ],
+      "num_sessions": 19
+    },
+    "val": {
+      "count": 1089,
+      "ratio": 0.2273,
+      "sessions": [
+        "car_session_01",
+        "car_session_04",
+        "car_session_06",
+        "car_session_16",
+        "car_session_21",
+        "car_session_27",
+        "car_session_31",
+        "car_session_34"
+      ],
+      "num_sessions": 8
+    },
+    "test": {
+      "count": 1106,
+      "ratio": 0.2308,
+      "sessions": [
+        "car_session_05",
+        "car_session_07",
+        "car_session_12",
+        "car_session_14",
+        "car_session_18",
+        "car_session_19",
+        "car_session_25",
+        "car_session_32",
+        "ext_session_0"
+      ],
+      "num_sessions": 9
+    }
+  },
+  "leakage_checks": {
+    "shared_filepaths": 0,
+    "shared_md5_hashes": 0,
+    "shared_vehicle_sessions": 0,
+    "status": "PASSED"
+  }
+}

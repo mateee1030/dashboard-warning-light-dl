@@ -1,0 +1,6 @@
+run_name,display_name,test_accuracy,test_precision_macro,test_recall_macro,test_f1_macro,test_roc_auc_ovr_macro,inference_ms_per_image,model_size_mb,total_params
+baseline_hog_logreg,Baseline (HOG+HSV+LogReg),0.5127,0.5137,0.5128,0.5119,0.8996,1.28,0.05,8540
+custom_cnn,Saját CNN (DashboardCNN),0.4158,0.4232,0.4157,0.3986,0.8793,0.33,1.31,341550
+resnet18_frozen,ResNet18 (Feature Extraction),0.8795,0.8838,0.8799,0.8781,0.9928,0.47,42.74,11183694
+resnet18_finetuned,ResNet18 (Fine-Tuned),1.0,1.0,1.0,1.0,1.0,0.46,42.74,11183694
+mobilenet_v3_small,MobileNetV3-Small (Fine-Tuned),0.9991,0.9991,0.9991,0.9991,1.0,2.86,5.96,1532206

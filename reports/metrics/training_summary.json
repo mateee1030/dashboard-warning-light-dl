@@ -1,0 +1,94 @@
+{
+  "main_models": [
+    {
+      "run_name": "custom_cnn",
+      "model_key": "custom_cnn",
+      "total_params": 341550,
+      "trainable_params": 341550,
+      "best_epoch": 16,
+      "final_train_acc": 0.2693,
+      "best_val_acc": 0.4233,
+      "best_val_f1_macro": 0.4092,
+      "best_val_loss": 1.8803,
+      "overfitting_gap": -0.154,
+      "total_train_time_sec": 141.26
+    },
+    {
+      "run_name": "resnet18_frozen",
+      "model_key": "resnet18_frozen",
+      "total_params": 11183694,
+      "trainable_params": 7182,
+      "best_epoch": 12,
+      "final_train_acc": 0.7045,
+      "best_val_acc": 0.876,
+      "best_val_f1_macro": 0.8744,
+      "best_val_loss": 0.7773,
+      "overfitting_gap": -0.1715,
+      "total_train_time_sec": 106.86
+    },
+    {
+      "run_name": "resnet18_finetuned",
+      "model_key": "resnet18_finetuned",
+      "total_params": 11183694,
+      "trainable_params": 11026190,
+      "best_epoch": 9,
+      "final_train_acc": 0.9958,
+      "best_val_acc": 1.0,
+      "best_val_f1_macro": 1.0,
+      "best_val_loss": 0.3208,
+      "overfitting_gap": -0.0042,
+      "total_train_time_sec": 144.12
+    },
+    {
+      "run_name": "mobilenet_v3_small",
+      "model_key": "mobilenet_v3_small",
+      "total_params": 1532206,
+      "trainable_params": 1527134,
+      "best_epoch": 16,
+      "final_train_acc": 0.9961,
+      "best_val_acc": 0.9991,
+      "best_val_f1_macro": 0.9991,
+      "best_val_loss": 0.3161,
+      "overfitting_gap": -0.003,
+      "total_train_time_sec": 170.92
+    }
+  ],
+  "ablation_study": [
+    {
+      "run_name": "custom_cnn",
+      "optimizer": "adamw",
+      "lr": 0.002,
+      "augment": true,
+      "dropout_p": 0.35,
+      "final_train_acc": 0.2693,
+      "best_val_acc": 0.4233,
+      "best_val_f1_macro": 0.4092,
+      "overfitting_gap": -0.154,
+      "total_train_time_sec": 141.26
+    },
+    {
+      "run_name": "ablation_cnn_sgd",
+      "optimizer": "sgd",
+      "lr": 0.025,
+      "augment": true,
+      "dropout_p": 0.35,
+      "final_train_acc": 0.1895,
+      "best_val_acc": 0.292,
+      "best_val_f1_macro": 0.263,
+      "overfitting_gap": -0.1025,
+      "total_train_time_sec": 101.51
+    },
+    {
+      "run_name": "ablation_cnn_no_reg",
+      "optimizer": "adamw",
+      "lr": 0.002,
+      "augment": false,
+      "dropout_p": 0.0,
+      "final_train_acc": 0.896,
+      "best_val_acc": 0.8384,
+      "best_val_f1_macro": 0.8364,
+      "overfitting_gap": 0.0576,
+      "total_train_time_sec": 24.55
+    }
+  ]
+}

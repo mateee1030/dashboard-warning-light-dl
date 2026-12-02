@@ -1,0 +1,141 @@
+{
+  "best_model": "resnet18_finetuned",
+  "total_test_samples": 1104,
+  "total_errors": 0,
+  "error_rate": 0.0,
+  "top_confused_pairs": [],
+  "subgroup_performance": {
+    "brightness_group": {
+      "bright_glare": {
+        "count": 522,
+        "accuracy": 1.0,
+        "error_count": 0
+      },
+      "dark": {
+        "count": 274,
+        "accuracy": 1.0,
+        "error_count": 0
+      },
+      "normal": {
+        "count": 308,
+        "accuracy": 1.0,
+        "error_count": 0
+      }
+    },
+    "blur_group": {
+      "high_blur": {
+        "count": 308,
+        "accuracy": 1.0,
+        "error_count": 0
+      },
+      "mild_blur": {
+        "count": 203,
+        "accuracy": 1.0,
+        "error_count": 0
+      },
+      "sharp": {
+        "count": 593,
+        "accuracy": 1.0,
+        "error_count": 0
+      }
+    },
+    "occluded": {
+      "False": {
+        "count": 975,
+        "accuracy": 1.0,
+        "error_count": 0
+      },
+      "True": {
+        "count": 129,
+        "accuracy": 1.0,
+        "error_count": 0
+      }
+    },
+    "cluster_type": {
+      "brushed_metal": {
+        "count": 137,
+        "accuracy": 1.0,
+        "error_count": 0
+      },
+      "colored_badge": {
+        "count": 138,
+        "accuracy": 1.0,
+        "error_count": 0
+      },
+      "digital_lcd": {
+        "count": 141,
+        "accuracy": 1.0,
+        "error_count": 0
+      },
+      "light_lcd": {
+        "count": 139,
+        "accuracy": 1.0,
+        "error_count": 0
+      },
+      "matte_plastic": {
+        "count": 141,
+        "accuracy": 1.0,
+        "error_count": 0
+      },
+      "piano_black": {
+        "count": 139,
+        "accuracy": 1.0,
+        "error_count": 0
+      },
+      "sunlit_cluster": {
+        "count": 137,
+        "accuracy": 1.0,
+        "error_count": 0
+      },
+      "white_manual": {
+        "count": 132,
+        "accuracy": 1.0,
+        "error_count": 0
+      }
+    },
+    "style_id": {
+      "0": {
+        "count": 141,
+        "accuracy": 1.0,
+        "error_count": 0
+      },
+      "1": {
+        "count": 139,
+        "accuracy": 1.0,
+        "error_count": 0
+      },
+      "2": {
+        "count": 141,
+        "accuracy": 1.0,
+        "error_count": 0
+      },
+      "3": {
+        "count": 137,
+        "accuracy": 1.0,
+        "error_count": 0
+      },
+      "4": {
+        "count": 137,
+        "accuracy": 1.0,
+        "error_count": 0
+      },
+      "5": {
+        "count": 132,
+        "accuracy": 1.0,
+        "error_count": 0
+      },
+      "6": {
+        "count": 139,
+        "accuracy": 1.0,
+        "error_count": 0
+      },
+      "7": {
+        "count": 138,
+        "accuracy": 1.0,
+        "error_count": 0
+      }
+    }
+  },
+  "mean_confidence_correct": 0.9586,
+  "mean_confidence_errors": null
+}

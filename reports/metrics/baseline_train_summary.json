@@ -1,0 +1,35 @@
+{
+  "model_name": "Baseline (HOG + HSV + LogisticRegression)",
+  "feature_dim": 610,
+  "best_C": 0.05,
+  "train_acc": 0.9954,
+  "train_f1_macro": 0.9954,
+  "val_acc": 0.5519,
+  "val_f1_macro": 0.549,
+  "val_precision_macro": 0.5494,
+  "val_recall_macro": 0.5511,
+  "val_tuning_log": [
+    {
+      "C": 0.05,
+      "val_acc": 0.5519,
+      "val_f1_macro": 0.549
+    },
+    {
+      "C": 0.25,
+      "val_acc": 0.5179,
+      "val_f1_macro": 0.5153
+    },
+    {
+      "C": 1.0,
+      "val_acc": 0.5041,
+      "val_f1_macro": 0.502
+    },
+    {
+      "C": 4.0,
+      "val_acc": 0.5106,
+      "val_f1_macro": 0.5077
+    }
+  ],
+  "training_time_sec": 23.07,
+  "model_path": "C:\\Users\\matek\\Documents\\Projekt\\models\\baseline_hog_logreg.joblib"
+}
